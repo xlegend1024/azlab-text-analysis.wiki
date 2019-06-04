@@ -8,4 +8,4 @@
 
 ## [4. Logic App](https://github.com/xlegend1024/azlab-text-analysis/tree/master/4.LogicApp)
 
-## Delete Resource Group
+## 5. Delete Resource Group
